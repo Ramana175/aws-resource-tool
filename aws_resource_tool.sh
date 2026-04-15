@@ -15,6 +15,7 @@
 # ./aws_resource_tool.sh <aws_region> <aws_service>
 #
 # Example:
+#./aws_resource_tool.sh us-east-1 ec2
 # ./aws_resource_tool.sh us-east-1 ec2
 ###############################################################################
 
